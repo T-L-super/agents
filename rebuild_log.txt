@@ -1,0 +1,21 @@
+Starting index rebuild...
+Loaded config
+Chroma path: ./data/chroma_db
+Chunk metadata: ./data/index/chunk_metadata.json
+Initializing ChromaDB...
+Deleted existing collection
+Created new collection 'bestieu_docs'
+Found 728 chunks in metadata
+
+Testing with first chunk: chunk_prefix_04062603bcbec4fa6a35bd878fa6807e_000
+Content length: 344
+Loading embedding model...
+Generating embedding...
+Embedding dimension: 1024
+Adding test document to collection...
+Successfully added test document!
+
+Verifying...
+Retrieved 1 documents
+
+=== Index rebuild complete! ===
